@@ -4,7 +4,8 @@
 
 <h1 align="center">Senior Software Engineer</h1>
 
-<p align="center"><strong>One master skill. A complete engineering system. Multiple agent runtimes.</strong></p>
+<p align="center"><strong>Uma habilidade essencial. Um sistema de engenharia completo. Múltiplos tempos de execução de agentes.
+</strong></p>
 
 <p align="center">
   <a href="https://github.com/vinifersantos/skill-engineering-software/actions/workflows/validate.yml"><img src="https://github.com/vinifersantos/skill-engineering-software/actions/workflows/validate.yml/badge.svg?branch=main" alt="Validate" /></a>
